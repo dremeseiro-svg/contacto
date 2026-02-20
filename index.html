@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACTO | DANIEL REMESEIRO - Sociedad Errante</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --main-bg: #ffffff; 
+            --text-color: #000000; 
+            --accent-color: #555555; 
+        }
+        * { box-sizing: border-box; -webkit-print-color-adjust: exact; }
+        
+        body { 
+            margin: 0; padding: 0; 
+            background-color: #f4f4f4; 
+            font-family: 'Lato', sans-serif; 
+            display: flex; justify-content: center;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page { 
+            width: 210mm; min-height: 296.5mm; background: var(--main-bg); 
+            margin: 20px 0; padding: 25mm; position: relative; 
+            display: flex; flex-direction: column; box-shadow: 0 0 30px rgba(0,0,0,0.1); 
+        }
+
+        h2 { 
+            font-family: 'Playfair Display', serif; 
+            text-transform: uppercase; letter-spacing: 8px; 
+            font-weight: 400; font-size: 2rem; 
+            border-bottom: 1px solid #eee; padding-bottom: 20px; margin-bottom: 40px; 
+            text-align: center;
+        }
+
+        .contact-content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h3 { 
+            font-family: 'Lato', sans-serif; 
+            font-size: 0.8rem; text-transform: uppercase; 
+            letter-spacing: 4px; margin-bottom: 10px; font-weight: 700; 
+            color: var(--accent-color);
+        }
+
+        .address {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            text-align: center;
+            margin-bottom: 10px;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .appointment-note {
+            font-family: 'Lato', sans-serif;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #888;
+            margin-bottom: 35px;
+            border: 1px solid #eee;
+            padding: 8px 15px;
+        }
+
+        /* --- MAPA ESTÉTICA BULD --- */
+        .map-wrapper {
+            width: 100%;
+            height: 450px;
+            background: #eee;
+            margin-bottom: 50px;
+            border: 1px solid #eee;
+            overflow: hidden;
+            filter: grayscale(1) contrast(1.1);
+            transition: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .map-wrapper:hover { filter: grayscale(0) contrast(1); }
+        iframe { width: 100%; height: 100%; border: 0; }
+
+        /* --- FOOTER HOMOLOGADO --- */
+        footer { 
+            text-align: center; 
+            font-family: 'Lato', sans-serif; font-size: 0.65rem; 
+            letter-spacing: 2px; color: var(--accent-color); 
+            text-transform: uppercase; border-top: 0.5px solid #eee; padding-top: 30px; 
+            line-height: 1.8;
+        }
+        .footer-links { margin: 15px 0; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .footer-links a { color: #000; text-decoration: none; font-weight: 700; transition: 0.3s; border-bottom: 1px solid transparent; }
+        .footer-links a:hover { border-bottom: 1px solid #000; }
+
+        @media print {
+            body { background: white; }
+            .page { margin: 0; box-shadow: none; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="page">
+        <h2>Contacto</h2>
+        
+        <div class="contact-content">
+            <h3>Taller Daniel Remeseiro</h3>
+            <p class="address">
+                Rúa Ángel Rebollo 79, Bajo<br>
+                15002 A Coruña, Galicia, España
+            </p>
+            
+            <div class="appointment-note">
+                Visitas bajo cita previa.
+            </div>
+
+            <div class="map-wrapper">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2900.288214227918!2d-8.401416623405!3d43.381440771116265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2e7cf096472491%3A0x6b44a47ed2265009!2sR%C3%BAa%20%C3%81ngel%20Rebollo%2C%2079%2C%2015002%20A%20Coru%C3%B1a!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <footer>
+            DANIEL REMESEIRO · PROYECTO BULD<br>
+            A CORUÑA, GALICIA
+            <div class="footer-links">
+                <a href="mailto:dremeseiro@gmail.com">dremeseiro@gmail.com</a>
+                <a href="https://wa.me/34654391870" target="_blank">WhatsApp</a>
+                <a href="http://www.danielremeseiro.es" target="_blank">www.danielremeseiro.es</a>
+            </div>
+            <div style="margin-top: 10px; font-weight: 700; color: #000;">© Daniel Remeseiro FEBRERO 2026</div>
+        </footer>
+    </section>
+
+</body>
+</html>
